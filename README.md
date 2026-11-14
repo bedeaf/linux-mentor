@@ -30,6 +30,7 @@ bu durumda normal bir Linux terminalinde çalıştır.
 - [01-fork](chapters/01-fork/README.md)
 - [02-dup](chapters/02-dup/README.md)
 - [03-proc](chapters/03-proc/README.md)
+- [04-pipe](chapters/04-pipe/README.md)
 <!-- chapters:end -->
 
 ## Yol haritası
