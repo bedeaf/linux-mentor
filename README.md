@@ -31,6 +31,7 @@ bu durumda normal bir Linux terminalinde çalıştır.
 - [02-dup](chapters/02-dup/README.md)
 - [03-proc](chapters/03-proc/README.md)
 - [04-pipe](chapters/04-pipe/README.md)
+- [05-raii](chapters/05-raii/README.md)
 <!-- chapters:end -->
 
 ## Yol haritası
