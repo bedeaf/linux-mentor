@@ -33,6 +33,7 @@ bu durumda normal bir Linux terminalinde çalıştır.
 - [04-pipe](chapters/04-pipe/README.md)
 - [05-raii](chapters/05-raii/README.md)
 - [06-mmap](chapters/06-mmap/README.md)
+- [07-signals](chapters/07-signals/README.md)
 <!-- chapters:end -->
 
 ## Yol haritası
