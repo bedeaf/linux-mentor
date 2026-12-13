@@ -34,6 +34,7 @@ bu durumda normal bir Linux terminalinde çalıştır.
 - [05-raii](chapters/05-raii/README.md)
 - [06-mmap](chapters/06-mmap/README.md)
 - [07-signals](chapters/07-signals/README.md)
+- [08-unix-socket](chapters/08-unix-socket/README.md)
 <!-- chapters:end -->
 
 ## Yol haritası
